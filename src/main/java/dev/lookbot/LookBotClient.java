@@ -70,7 +70,7 @@ public class LookBotClient implements ClientModInitializer {
                 return InteractionResult.CONSUME;
             }
             if (b.hasShield()) {
-                player.displayClientMessage(Component.literal(b.botName() + " already has a shield."), true);
+                player.sendSystemMessage(Component.literal(b.botName() + " already has a shield."));
                 return InteractionResult.CONSUME;
             }
             takeShield(player, hand, b);
